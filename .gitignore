@@ -1,0 +1,6 @@
+__pycache__/
+*.log
+*.log.txt
+hs_err_pid*.log
+replay_pid*.log
+.env
